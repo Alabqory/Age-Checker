@@ -1,0 +1,99 @@
+:root{
+    --background-color: #f2fcf4;
+    --primary-color: #1c3b2c;
+    --secondary-color: #ceb050;
+    --small-size: 15px;
+    --large-size: 25px;
+    --marging: 3pc;
+    --padding: 5pc;
+}
+
+*{
+    padding: none;
+    margin: none;
+    box-sizing: border-box;
+}
+
+body{
+    margin: auto;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    background-color: var(--background-color);
+    nav{
+        text-align: center;
+
+        h1{
+            font-size: var(--marging);
+            font-weight: bolder;
+            color: var(--primary-color);
+            margin: 0;
+            padding-top: var(--marging);
+        }
+
+        span{
+            color: var(--secondary-color);
+        }
+        
+        p{
+            font-weight: bolder;
+        }
+    }
+}
+
+section{
+    margin: auto;
+    height: 50vh;
+    width: 60vw;
+    background-color: var(--primary-color);
+    border-radius: var(--large-size);
+    margin-top: var(--marging);
+    padding-top: var(--small-size);
+
+
+    i{
+        font-size: var(--large-size);
+        color: var(--background-color);
+    }
+    h1{
+        color: white;
+        text-align: center;
+    }
+
+    
+    input{
+        height: 7vh;
+        width: 50vw;
+        margin-left: var(--marging);
+        border-radius: 5px;
+        padding-left: var(--large-size);
+        border: none;
+        outline: none;
+        border-radius: 10px;
+        cursor: pointer;
+    }
+
+    button{
+        height: 7vh;
+        width: 50vw;
+        margin-left: var(--marging);
+        margin-bottom: var(--marging);
+        border-radius: 5px;
+        font-size: var(--small-size);
+        text-align: center;
+        padding: 0;
+        font-weight: bolder;
+        border: none;
+        border-radius: 10px;
+        cursor: pointer;
+        background-color: var(--secondary-color);
+        color: var(--background-color);
+        outline: none;
+    }
+
+    div{
+        text-align: center;
+        font-weight: bolder;
+        font-size: var(--large-size);
+        color: var(--background-color);
+    }
+}
+
